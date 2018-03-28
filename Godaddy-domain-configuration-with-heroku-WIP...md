@@ -1,0 +1,1 @@
+This guide can help you to configure your domain with [Heroku](https://dashboard.heroku.com/login) application
